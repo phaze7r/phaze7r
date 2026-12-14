@@ -1,12 +1,12 @@
 <h1 align="center">Hey, I'm Faizan 👋</h1>
 
 <p align="center">
-  <b>Founder of Texodus INC · Lead AI Software Engineer · Researcher</b><br>
+  <b>Founder of Texodus · Lead AI Software Engineer · Researcher</b><br>
   Building web products and AI-driven systems. Researching how natural-language place descriptions become structured geospatial tags.
 </p>
 
 <p align="center">
-  <a href="https://texodus.tech"><img src="https://img.shields.io/badge/Texodus_INC-texodus.tech-0a0a0a?style=for-the-badge&logo=safari&logoColor=white" alt="Texodus INC"></a>
+  <a href="https://texodus.tech"><img src="https://img.shields.io/badge/Texodus-texodus.tech-0a0a0a?style=for-the-badge&logo=safari&logoColor=white" alt="Texodus"></a>
   <a href="https://linkedin.com/in/faizan7r"><img src="https://img.shields.io/badge/LinkedIn-faizan7r-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:faizan@texodus.tech"><img src="https://img.shields.io/badge/Email-faizan%40texodus.tech-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -20,21 +20,32 @@
 
 ## 🧑‍💻 About
 
-- 🚀 Founder & Lead AI Software Engineer at **[Texodus INC](https://texodus.tech)**
+- 🚀 Founder & Lead AI Software Engineer at **[Texodus](https://texodus.tech)**
 - 🔬 Thesis in progress: geospatial tagging of volunteered place descriptions (FP-Growth + Bayesian Elastic Net)
-- 🌐 Web development and AI SEO (visibility in search engines and AI assistants)
+- 🌐 Web development, AI automation and SEO / GEO / AEO (visibility in search engines and AI assistants)
 - 📚 Learning machine learning in depth
 - 🤝 Open to collaborating on **NLP**, **OSM tags**, **Omarchy** and **Omarchy plugins**
 - 📫 Reach me at [faizan@texodus.tech](mailto:faizan@texodus.tech)
 
-## 🏢 Texodus INC
+## 🏢 Texodus
 
 <!-- EDIT HERE: update company details below as they change -->
 
+**[Texodus](https://texodus.tech)** is a remote software company: *"Let's Build."* A small team for businesses in the US, UK and the Gulf, led by an AI engineer.
+
 **Role:** Founder & Lead AI Software Engineer
-**Website:** [texodus.tech](https://texodus.tech)
-**What we do:** Web development, AI-powered features and products, and AI SEO.
-**Focus:** Building the company and its products end to end, from design and engineering to launch.
+
+**Services**
+
+- 🤖 **AI automation:** email, invoices, reports and follow-ups handed to AI workflows
+- 🌐 **Web development:** fast, mobile-first sites and web apps, with SEO built in
+- 📱 **App development:** iOS and Android apps
+- 🔎 **SEO, GEO and AEO:** ranking on Google and getting cited by ChatGPT, Gemini and other AI search
+- 🧩 **Custom software:** tools built around how a business already runs
+- 🖥️ **Servers and networks:** managed VPS hosting, backups and monitoring
+- 🧾 **TexVentory POS:** point-of-sale software for shops, restaurants and car washes
+
+**By the numbers:** 14+ years building websites · 7 years of SEO · 3.37K organic clicks in 28 days for one retail client
 
 ## 🔬 Research
 
@@ -45,7 +56,7 @@ Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Grow
 
 | Area | What I'm doing |
 | :-- | :-- |
-| Web development | Shipping production sites and products at Texodus INC |
+| Web development | Shipping production sites and products at Texodus |
 | AI SEO | Making brands visible to search engines and AI assistants |
 | Machine learning | Learning it in depth, driven by the thesis work |
 | NLP & OSM tags | Active research area, open to collaboration |
