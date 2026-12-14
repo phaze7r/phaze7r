@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://texodus.tech"><img src="https://img.shields.io/badge/Texodus-texodus.tech-0a0a0a?style=for-the-badge&logo=safari&logoColor=white" alt="Texodus"></a>
-  <a href="https://linkedin.com/in/faizan7r"><img src="https://img.shields.io/badge/LinkedIn-faizan7r-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:faizan@texodus.tech"><img src="https://img.shields.io/badge/Email-faizan%40texodus.tech-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://texodus.tech"><img src="https://img.shields.io/badge/Texodus-texodus.tech-0d1117?style=for-the-badge&logo=safari&logoColor=e6edf3&labelColor=0d1117" alt="Texodus"></a>
+  <a href="https://linkedin.com/in/faizan7r"><img src="https://img.shields.io/badge/LinkedIn-faizan7r-0d1117?style=for-the-badge&logo=linkedin&logoColor=e6edf3&labelColor=0d1117" alt="LinkedIn"></a>
+  <a href="mailto:faizan@texodus.tech"><img src="https://img.shields.io/badge/Email-faizan%40texodus.tech-0d1117?style=for-the-badge&logo=gmail&logoColor=e6edf3&labelColor=0d1117" alt="Email"></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=phaze7r&label=Profile+views&color=0e75b6&style=flat" alt="Profile views">
-  <img src="https://img.shields.io/github/followers/phaze7r?label=Followers&style=flat&logo=github" alt="Followers">
+  <img src="https://komarev.com/ghpvc/?username=phaze7r&label=Profile+views&color=21262d&style=flat&labelColor=21262d" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/phaze7r?label=Followers&style=flat&logo=github&color=21262d&labelColor=21262d" alt="Followers">
 </p>
 
 ---
@@ -63,25 +63,27 @@ Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Grow
 | Omarchy | Open to collaborating on Omarchy and Omarchy plugins |
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Rust-dea584?style=flat-square&logo=rust&logoColor=black" alt="Rust">
-  <img src="https://img.shields.io/badge/Jupyter-f37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/OpenStreetMap-7ebc6f?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap">
-  <img src="https://img.shields.io/badge/Linux-fcc624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=e6edf3" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=e6edf3" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=e6edf3" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Rust-21262d?style=flat-square&logo=rust&logoColor=e6edf3" alt="Rust">
+  <img src="https://img.shields.io/badge/Jupyter-21262d?style=flat-square&logo=jupyter&logoColor=e6edf3" alt="Jupyter">
+  <img src="https://img.shields.io/badge/OpenStreetMap-21262d?style=flat-square&logo=openstreetmap&logoColor=e6edf3" alt="OpenStreetMap">
+  <img src="https://img.shields.io/badge/Linux-21262d?style=flat-square&logo=linux&logoColor=e6edf3" alt="Linux">
 </p>
 
 ## 📊 GitHub activity
 
+<!-- Palette: dark #0d1117, border #30363d, text #e6edf3, muted #8b949e, single accent green #2ea043 -->
+
 <p align="center">
-  <img src="https://ghchart.rshah.org/0e75b6/phaze7r" alt="phaze7r GitHub contribution chart" width="100%">
+  <img src="https://ghchart.rshah.org/2ea043/phaze7r" alt="phaze7r GitHub contribution chart" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=phaze7r&theme=github-dark&hide_border=true" alt="GitHub streak" height="165">
+  <img src="https://streak-stats.demolab.com?user=phaze7r&background=0d1117&border=30363d&stroke=30363d&ring=2ea043&fire=2ea043&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e" alt="GitHub streak" height="165">
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=phaze7r&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=phaze7r&show_icons=true&hide_title=true&hide_border=false&bg_color=0d1117&border_color=30363d&text_color=e6edf3&icon_color=2ea043&hide=contribs" alt="GitHub stats" height="165">
 </p>
 
 ## 🤝 Let's work together
