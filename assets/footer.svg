@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="Let's build">
+  <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2ea043" stop-opacity=".45"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient></defs>
+  <style>.t{font-family:'SF Mono',ui-monospace,Menlo,Consolas,monospace;font-size:18px;fill:#8b949e}</style>
+  <g>
+    <path fill="url(#w)" opacity=".5"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 70 Q150 30 300 70 T600 70 T900 70 T1200 70 V140 H0Z;M0 70 Q150 110 300 70 T600 70 T900 70 T1200 70 V140 H0Z;M0 70 Q150 30 300 70 T600 70 T900 70 T1200 70 V140 H0Z"/></path>
+    <path fill="url(#w)" opacity=".8"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 90 Q150 60 300 90 T600 90 T900 90 T1200 90 V140 H0Z;M0 90 Q150 120 300 90 T600 90 T900 90 T1200 90 V140 H0Z;M0 90 Q150 60 300 90 T600 90 T900 90 T1200 90 V140 H0Z"/></path>
+  </g>
+  <text class="t" x="600" y="60" text-anchor="middle">Let's build something together.</text>
+</svg>

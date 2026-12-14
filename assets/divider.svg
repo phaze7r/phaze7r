@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="1200" height="12" role="presentation">
+  <defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#30363d" stop-opacity="0"/><stop offset=".5" stop-color="#30363d"/><stop offset="1" stop-color="#30363d" stop-opacity="0"/></linearGradient>
+  <linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#2ea043" stop-opacity="0"/><stop offset=".5" stop-color="#7ee787"/><stop offset="1" stop-color="#2ea043" stop-opacity="0"/></linearGradient></defs>
+  <rect y="5" width="1200" height="2" fill="url(#l)"/>
+  <rect y="4.5" width="300" height="3" rx="1.5" fill="url(#p)"><animate attributeName="x" values="-300;1200" dur="4s" repeatCount="indefinite"/></rect>
+  <circle cx="600" cy="6" r="3" fill="#2ea043"><animate attributeName="r" values="2;4;2" dur="2.5s" repeatCount="indefinite"/></circle>
+</svg>

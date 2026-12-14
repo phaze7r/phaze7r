@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="phaze7r — founder of Texodus, lead AI software engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0a0f14"/></linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6edf3"/><stop offset="0.5" stop-color="#7ee787"/><stop offset="1" stop-color="#e6edf3"/>
+      <animate attributeName="x1" values="-1;0" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1" dur="6s" repeatCount="indefinite"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2ea043" stop-opacity="0.35"/><stop offset="1" stop-color="#2ea043" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#21262d" stroke-width="1"/></pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+    <mask id="m"><rect width="1200" height="320" fill="url(#fade)"/></mask>
+  </defs>
+  <style>
+    .t{font-family:'SF Mono',ui-monospace,Menlo,Consolas,monospace}
+    .name{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700;font-size:64px}
+    .role{font-size:22px;fill:#8b949e;opacity:0;animation:cycle 12s infinite}
+    .r1{animation-delay:0s}.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}
+    @keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,22%{opacity:1;transform:none}26%,100%{opacity:0}}
+    .cur{animation:blink 1s steps(1) infinite;fill:#2ea043}
+    @keyframes blink{50%{opacity:0}}
+    .dot{fill:#2ea043;opacity:.6;animation:float 7s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0);opacity:.2}50%{transform:translateY(-22px);opacity:.8}}
+    .scan{animation:scan 5s linear infinite}
+    @keyframes scan{from{transform:translateY(-10px)}to{transform:translateY(330px)}}
+  </style>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <g mask="url(#m)"><rect width="1200" height="320" fill="url(#grid)"/></g>
+  <ellipse cx="600" cy="150" rx="520" ry="150" fill="url(#glow)"><animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite"/></ellipse>
+  <rect class="scan" width="1200" height="2" fill="#2ea043" opacity="0.25"/>
+  <circle class="dot" cx="140" cy="240" r="3"/><circle class="dot" cx="300" cy="90" r="2" style="animation-delay:-2s"/>
+  <circle class="dot" cx="880" cy="250" r="3" style="animation-delay:-4s"/><circle class="dot" cx="1040" cy="80" r="2" style="animation-delay:-1s"/>
+  <circle class="dot" cx="1110" cy="200" r="3" style="animation-delay:-3s"/><circle class="dot" cx="80" cy="110" r="2" style="animation-delay:-5s"/>
+  <text class="t" x="600" y="92" text-anchor="middle" font-size="18" fill="#2ea043">~/phaze7r $ whoami</text>
+  <text class="name" x="600" y="170" text-anchor="middle" fill="url(#name)">Faizan · phaze7r</text>
+  <g class="t" text-anchor="middle">
+    <text class="role r1" x="600" y="222">Founder of Texodus</text>
+    <text class="role r2" x="600" y="222">Lead AI Software Engineer</text>
+    <text class="role r3" x="600" y="222">AI automation · Web · SEO / GEO / AEO</text>
+    <text class="role r4" x="600" y="222">Researching geospatial tagging with NLP</text>
+  </g>
+  <rect class="cur" x="596" y="252" width="10" height="3"/>
+</svg>
