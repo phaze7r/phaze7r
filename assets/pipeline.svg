@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Research pipeline: place description, FP-Growth, Bayesian Elastic Net, OSM tags">
+  <style>
+    .t{font-family:'SF Mono',ui-monospace,Menlo,Consolas,monospace}
+    .box{fill:#0d1117;stroke:#30363d;stroke-width:1.5}
+    .lbl{fill:#e6edf3;font-size:17px;font-weight:600;text-anchor:middle}
+    .sub{fill:#8b949e;font-size:13px;text-anchor:middle}
+    .flow{stroke:#2ea043;stroke-width:2;stroke-dasharray:6 8;fill:none;animation:dash 1.2s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-14}}
+    .b{animation:pulse 6s infinite}.b2{animation-delay:1.5s}.b3{animation-delay:3s}.b4{animation-delay:4.5s}
+    @keyframes pulse{0%,20%,100%{stroke:#30363d}8%{stroke:#2ea043}}
+  </style>
+  <g class="t">
+    <rect class="box b" x="20" y="35" width="250" height="80" rx="10"/><text class="lbl" x="145" y="72">Place description</text><text class="sub" x="145" y="95">free-text input</text>
+    <rect class="box b b2" x="325" y="35" width="250" height="80" rx="10"/><text class="lbl" x="450" y="72">FP-Growth</text><text class="sub" x="450" y="95">frequent patterns</text>
+    <rect class="box b b3" x="630" y="35" width="270" height="80" rx="10"/><text class="lbl" x="765" y="72">Bayesian Elastic Net</text><text class="sub" x="765" y="95">sparse tag model</text>
+    <rect class="box b b4" x="955" y="35" width="225" height="80" rx="10"/><text class="lbl" x="1067" y="72">OSM tags</text><text class="sub" x="1067" y="95">structured output</text>
+  </g>
+  <path class="flow" d="M270 75H325"/><path class="flow" d="M575 75H630"/><path class="flow" d="M900 75H955"/>
+</svg>

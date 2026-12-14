@@ -58,6 +58,10 @@
 **Geospatial Tagging of Volunteered Place Descriptions** *(thesis in progress)*
 Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Growth** frequent-pattern mining and a **Bayesian Elastic Net**.
 
+<p align="center">
+  <img src="assets/pipeline.svg" alt="Pipeline: place description to FP-Growth to Bayesian Elastic Net to OSM tags" width="100%">
+</p>
+
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## 🛠️ Tech & Focus
@@ -70,14 +74,8 @@ Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Grow
 | NLP & OSM tags | Active research area, open to collaboration |
 | Omarchy | Open to collaborating on Omarchy and Omarchy plugins |
 
-<p>
-  <img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=e6edf3" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=e6edf3" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=e6edf3" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Rust-21262d?style=flat-square&logo=rust&logoColor=e6edf3" alt="Rust">
-  <img src="https://img.shields.io/badge/Jupyter-21262d?style=flat-square&logo=jupyter&logoColor=e6edf3" alt="Jupyter">
-  <img src="https://img.shields.io/badge/OpenStreetMap-21262d?style=flat-square&logo=openstreetmap&logoColor=e6edf3" alt="OpenStreetMap">
-  <img src="https://img.shields.io/badge/Linux-21262d?style=flat-square&logo=linux&logoColor=e6edf3" alt="Linux">
+<p align="center">
+  <img src="assets/marquee.svg" alt="Python, TypeScript, JavaScript, Rust, Jupyter, OpenStreetMap, NLP, Linux, Omarchy" width="100%">
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
@@ -92,8 +90,6 @@ Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Grow
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=phaze7r&background=0d1117&border=30363d&stroke=30363d&ring=2ea043&fire=2ea043&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e" alt="GitHub streak" height="165">
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api?username=phaze7r&show_icons=true&hide_title=true&hide_border=false&bg_color=0d1117&border_color=30363d&text_color=e6edf3&icon_color=2ea043&hide=contribs" alt="GitHub stats" height="165">
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
