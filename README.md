@@ -1,4 +1,6 @@
-<h1 align="center">Hey, I'm Faizan 👋</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="phaze7r: founder of Texodus, lead AI software engineer" width="100%">
+</p>
 
 <p align="center">
   <b>Founder of Texodus · Lead AI Software Engineer · Researcher</b><br>
@@ -16,7 +18,7 @@
   <img src="https://img.shields.io/github/followers/phaze7r?label=Followers&style=flat&logo=github&color=21262d&labelColor=21262d" alt="Followers">
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## 🧑‍💻 About
 
@@ -26,6 +28,8 @@
 - 📚 Learning machine learning in depth
 - 🤝 Open to collaborating on **NLP**, **OSM tags**, **Omarchy** and **Omarchy plugins**
 - 📫 Reach me at [faizan@texodus.tech](mailto:faizan@texodus.tech)
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## 🏢 Texodus
 
@@ -47,10 +51,14 @@
 
 **By the numbers:** 14+ years building websites · 7 years of SEO · 3.37K organic clicks in 28 days for one retail client
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
 ## 🔬 Research
 
 **Geospatial Tagging of Volunteered Place Descriptions** *(thesis in progress)*
 Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Growth** frequent-pattern mining and a **Bayesian Elastic Net**.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## 🛠️ Tech & Focus
 
@@ -72,6 +80,8 @@ Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Grow
   <img src="https://img.shields.io/badge/Linux-21262d?style=flat-square&logo=linux&logoColor=e6edf3" alt="Linux">
 </p>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
 ## 📊 GitHub activity
 
 <!-- Palette: dark #0d1117, border #30363d, text #e6edf3, muted #8b949e, single accent green #2ea043 -->
@@ -86,8 +96,14 @@ Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Grow
   <img src="https://github-readme-stats.vercel.app/api?username=phaze7r&show_icons=true&hide_title=true&hide_border=false&bg_color=0d1117&border_color=30363d&text_color=e6edf3&icon_color=2ea043&hide=contribs" alt="GitHub stats" height="165">
 </p>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
 ## 🤝 Let's work together
 
 Open to collaborating on **NLP**, **OSM tags**, and **Omarchy plugins**.
 
 **Email** [faizan@texodus.tech](mailto:faizan@texodus.tech) · **LinkedIn** [faizan7r](https://linkedin.com/in/faizan7r) · **Web** [texodus.tech](https://texodus.tech)
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Let's build something together" width="100%">
+</p>
