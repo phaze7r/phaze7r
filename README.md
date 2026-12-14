@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="phaze7r: founder of Texodus, lead AI software engineer" width="100%">
+  <img src="assets/banner.svg" alt="phaze7r: founder, AI engineer @ Texodus" width="100%">
 </p>
 
 <p align="center">
-  <b>Founder of Texodus · Lead AI Software Engineer · Researcher</b><br>
+  <b>Founder, AI Engineer @ Texodus · Researcher</b><br>
   Building web products and AI-driven systems. Researching how natural-language place descriptions become structured geospatial tags.
 </p>
 
@@ -22,7 +22,7 @@
 
 ## 🧑‍💻 About
 
-- 🚀 Founder & Lead AI Software Engineer at **[Texodus](https://texodus.tech)**
+- 🚀 Founder, AI Engineer @ **[Texodus](https://texodus.tech)**
 - 🔬 Thesis in progress: geospatial tagging of volunteered place descriptions (FP-Growth + Bayesian Elastic Net)
 - 🌐 Web development, AI automation and SEO / GEO / AEO (visibility in search engines and AI assistants)
 - 📚 Learning machine learning in depth
@@ -37,7 +37,7 @@
 
 **[Texodus](https://texodus.tech)** is a remote software company: *"Let's Build."* A small team for businesses in the US, UK and the Gulf, led by an AI engineer.
 
-**Role:** Founder & Lead AI Software Engineer
+**Role:** Founder, AI Engineer @ Texodus
 
 **Services**
 
