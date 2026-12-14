@@ -22,7 +22,7 @@
 
 - 🚀 Founder & Lead AI Software Engineer at **[Texodus](https://texodus.tech)**
 - 🔬 Thesis in progress: geospatial tagging of volunteered place descriptions (FP-Growth + Bayesian Elastic Net)
-- 🌐 Web development and AI SEO (visibility in search engines and AI assistants)
+- 🌐 Web development, AI automation and SEO / GEO / AEO (visibility in search engines and AI assistants)
 - 📚 Learning machine learning in depth
 - 🤝 Open to collaborating on **NLP**, **OSM tags**, **Omarchy** and **Omarchy plugins**
 - 📫 Reach me at [faizan@texodus.tech](mailto:faizan@texodus.tech)
@@ -31,10 +31,21 @@
 
 <!-- EDIT HERE: update company details below as they change -->
 
+**[Texodus](https://texodus.tech)** is a remote software company: *"Let's Build."* A small team for businesses in the US, UK and the Gulf, led by an AI engineer.
+
 **Role:** Founder & Lead AI Software Engineer
-**Website:** [texodus.tech](https://texodus.tech)
-**What we do:** Web development, AI-powered features and products, and AI SEO.
-**Focus:** Building the company and its products end to end, from design and engineering to launch.
+
+**Services**
+
+- 🤖 **AI automation:** email, invoices, reports and follow-ups handed to AI workflows
+- 🌐 **Web development:** fast, mobile-first sites and web apps, with SEO built in
+- 📱 **App development:** iOS and Android apps
+- 🔎 **SEO, GEO and AEO:** ranking on Google and getting cited by ChatGPT, Gemini and other AI search
+- 🧩 **Custom software:** tools built around how a business already runs
+- 🖥️ **Servers and networks:** managed VPS hosting, backups and monitoring
+- 🧾 **TexVentory POS:** point-of-sale software for shops, restaurants and car washes
+
+**By the numbers:** 14+ years building websites · 7 years of SEO · 3.37K organic clicks in 28 days for one retail client
 
 ## 🔬 Research
 
