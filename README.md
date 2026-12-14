@@ -1,36 +1,47 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="phaze7r — founder of Texodus INC, lead AI software engineer" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index-dark.svg">
-  <img src="assets/index-light.svg" alt="Founder of Texodus INC and lead AI software engineer. Researching the geospatial tagging of volunteered place descriptions with FP-Growth and a Bayesian Elastic Net (thesis in progress). Web development and AI SEO. Learning machine learning. Open to collaborating on NLP, OSM Tags, Omarchy and Omarchy plugins. Contact: faizan@texodus.tech." width="100%">
-</picture>
+<h1 align="center">Hey, I'm Faizan 👋</h1>
 
 <p align="center">
-  <a href="https://linkedin.com/in/faizan7r"><img src="assets/btn-linkedin.svg" alt="LinkedIn — faizan7r" height="40"></a>&nbsp;
-  <a href="mailto:faizan@texodus.tech"><img src="assets/btn-email.svg" alt="Email — faizan@texodus.tech" height="40"></a>&nbsp;
-  <a href="https://texodus.tech"><img src="assets/btn-texodus.svg" alt="Texodus INC — texodus.tech" height="40"></a>
+  <b>Founder of Texodus INC · Lead AI Software Engineer · Researcher</b><br>
+  Building web products and AI-driven systems. Researching how natural-language place descriptions become structured geospatial tags.
+</p>
+
+<p align="center">
+  <a href="https://texodus.tech"><img src="https://img.shields.io/badge/Texodus_INC-texodus.tech-0a0a0a?style=for-the-badge&logo=safari&logoColor=white" alt="Texodus INC"></a>
+  <a href="https://linkedin.com/in/faizan7r"><img src="https://img.shields.io/badge/LinkedIn-faizan7r-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:faizan@texodus.tech"><img src="https://img.shields.io/badge/Email-faizan%40texodus.tech-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=phaze7r&label=Profile+views&color=0e75b6&style=flat" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/phaze7r?label=Followers&style=flat&logo=github" alt="Followers">
 </p>
 
 ---
 
-## Profile
+## 🧑‍💻 About
 
-Founder of **Texodus INC** and lead AI software engineer. I build web products and AI-driven systems, and I research how people describe places in natural language and how those descriptions can be turned into structured geospatial tags.
+- 🚀 Founder & Lead AI Software Engineer at **[Texodus INC](https://texodus.tech)**
+- 🔬 Thesis in progress: geospatial tagging of volunteered place descriptions (FP-Growth + Bayesian Elastic Net)
+- 🌐 Web development and AI SEO (visibility in search engines and AI assistants)
+- 📚 Learning machine learning in depth
+- 🤝 Open to collaborating on **NLP**, **OSM tags**, **Omarchy** and **Omarchy plugins**
+- 📫 Reach me at [faizan@texodus.tech](mailto:faizan@texodus.tech)
 
-## Experience
+## 🏢 Texodus INC
 
-**Founder & Lead AI Software Engineer — [Texodus INC](https://texodus.tech)**
-Building the company and its products end to end: web development, AI features and AI-search visibility (AI SEO).
+<!-- EDIT HERE: update company details below as they change -->
 
-## Research
+**Role:** Founder & Lead AI Software Engineer
+**Website:** [texodus.tech](https://texodus.tech)
+**What we do:** Web development, AI-powered features and products, and AI SEO.
+**Focus:** Building the company and its products end to end, from design and engineering to launch.
+
+## 🔬 Research
 
 **Geospatial Tagging of Volunteered Place Descriptions** *(thesis in progress)*
 Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Growth** frequent-pattern mining and a **Bayesian Elastic Net**.
 
-## Focus
+## 🛠️ Tech & Focus
 
 | Area | What I'm doing |
 | :-- | :-- |
@@ -40,20 +51,30 @@ Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Grow
 | NLP & OSM tags | Active research area, open to collaboration |
 | Omarchy | Open to collaborating on Omarchy and Omarchy plugins |
 
-## GitHub activity
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Rust-dea584?style=flat-square&logo=rust&logoColor=black" alt="Rust">
+  <img src="https://img.shields.io/badge/Jupyter-f37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/OpenStreetMap-7ebc6f?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap">
+  <img src="https://img.shields.io/badge/Linux-fcc624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+</p>
+
+## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=phaze7r&bg_color=0a0a0a&color=f2f2f2&line=f2f2f2&point=ffffff&area=true&area_color=f2f2f2&hide_border=true&hide_title=true&custom_title=phaze7r%20contributions" alt="phaze7r GitHub contribution activity graph" width="100%">
+  <img src="https://ghchart.rshah.org/0e75b6/phaze7r" alt="phaze7r GitHub contribution chart" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=phaze7r&background=0a0a0a&border=8a8a8a&stroke=8a8a8a&ring=f2f2f2&fire=f2f2f2&currStreakNum=f2f2f2&currStreakLabel=f2f2f2&sideNums=f2f2f2&sideLabels=8a8a8a&dates=8a8a8a&hide_border=false" alt="phaze7r GitHub streak" height="165">
+  <img src="https://streak-stats.demolab.com?user=phaze7r&theme=github-dark&hide_border=true" alt="GitHub streak" height="165">
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=phaze7r&layout=compact&hide_title=true&bg_color=0a0a0a&text_color=f2f2f2&border_color=8a8a8a&hide_border=false" alt="phaze7r top languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=phaze7r&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" height="165">
 </p>
 
-## Let's work together
+## 🤝 Let's work together
 
-I'm open to collaborating on **NLP**, **OSM tags**, and **Omarchy plugins**.
+Open to collaborating on **NLP**, **OSM tags**, and **Omarchy plugins**.
 
 **Email** [faizan@texodus.tech](mailto:faizan@texodus.tech) · **LinkedIn** [faizan7r](https://linkedin.com/in/faizan7r) · **Web** [texodus.tech](https://texodus.tech)
