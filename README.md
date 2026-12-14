@@ -77,7 +77,7 @@ Mapping free-text place descriptions to OpenStreetMap-style tags using **FP-Grow
 <!-- Palette: dark #0d1117, border #30363d, text #e6edf3, muted #8b949e, single accent green #2ea043 -->
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/2ea043/phaze7r" alt="phaze7r GitHub contribution chart" width="100%">
+  <img src="profile-3d-contrib/profile-night-green.svg" alt="phaze7r 3D GitHub contribution graph" width="100%">
 </p>
 
 <p align="center">
